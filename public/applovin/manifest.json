@@ -1,6 +1,6 @@
 {
   "platform": "applovin",
-  "generatedAt": "2026-11-30T01:28:35.011Z",
+  "generatedAt": "2026-12-01T01:16:04.582Z",
   "defaultMonth": "2026-11",
   "chunkDays": 7,
   "sourceFiles": [
@@ -8,16 +8,17 @@
     "report_2026-11-25_09_10_42_85.csv",
     "report_2026-11-26_09_10_21_1365.csv",
     "report_2026-11-27_09_11_02_6997.csv",
-    "report_2026-11-30_09_27_35_6650.csv"
+    "report_2026-11-30_09_27_35_6650.csv",
+    "report_2026-12-01_09_14_43_84.csv"
   ],
   "months": [
     {
       "id": "2026-11",
       "dateRange": {
         "min": "2026-11-23",
-        "max": "2026-11-29"
+        "max": "2026-11-30"
       },
-      "totalRecords": 48554,
+      "totalRecords": 55609,
       "parts": [
         {
           "id": "2026-11/22-28",
@@ -33,9 +34,9 @@
           "file": "2026-11/29-30.json",
           "dateRange": {
             "min": "2026-11-29",
-            "max": "2026-11-29"
+            "max": "2026-11-30"
           },
-          "totalRecords": 7065
+          "totalRecords": 14120
         }
       ]
     }
