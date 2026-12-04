@@ -1,6 +1,6 @@
 {
   "platform": "fb",
-  "generatedAt": "2026-12-03T01:18:55.591Z",
+  "generatedAt": "2026-12-04T01:18:00.630Z",
   "defaultMonth": "2026-12",
   "chunkDays": 7,
   "sourceFiles": [
@@ -182,7 +182,8 @@
     "Untitled-report_1130.xlsx",
     "Untitled-report_1201.xlsx",
     "Untitled-report_1202.xlsx",
-    "Untitled-report_1203.xlsx"
+    "Untitled-report_1203.xlsx",
+    "Untitled-report_1204.xlsx"
   ],
   "months": [
     {
@@ -519,18 +520,18 @@
       "id": "2026-12",
       "dateRange": {
         "min": "2026-12-01",
-        "max": "2026-12-02"
+        "max": "2026-12-03"
       },
-      "totalRecords": 30118,
+      "totalRecords": 50189,
       "parts": [
         {
           "id": "2026-12/01-07",
           "file": "2026-12/01-07.json",
           "dateRange": {
             "min": "2026-12-01",
-            "max": "2026-12-02"
+            "max": "2026-12-03"
           },
-          "totalRecords": 30118
+          "totalRecords": 50189
         }
       ]
     }
